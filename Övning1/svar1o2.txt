@@ -1,0 +1,15 @@
+Fråga 1:
+Program.cs, Employee.cs och Registry.cs
+
+Fråga 2:
+Program.cs:
+- Metod: Main()
+- Variabler: running, choice
+
+Employee.cs:
+- Attribut: Name, Salary
+- Metod: Employee() (konstruktor)
+
+Registry.cs:
+- Attribut: employees (lista)
+- Metoder: AddEmployee(), ShowEmployees()
